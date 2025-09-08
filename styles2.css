@@ -1,0 +1,122 @@
+body, h1, h2, p, ul, li {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    background-color: rgb(255, 255, 255);
+    
+}
+header{
+    background-color: rgb(0, 0, 0);
+    color: rgb(255, 255, 255);
+    padding:2rem;
+    display:flex;
+    justify-content: space-between;
+}
+.photo img{
+    max-width:200px;
+    height:7.5rem;
+    border-style:solid ;
+
+    border-color: black;
+    
+}
+.tappin li{
+    list-style-type: square;
+    padding: 0.5rem;
+}
+.bro{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding:1rem;
+    color: black;
+    border-style: solid;
+    border-color: black;
+    font-size: larger;
+    font-style: italic;
+}
+.bro li{
+    list-style-type: square;
+}
+footer{
+    text-align: center;
+    padding: 2rem;
+    color: white;
+    background-color: black;
+}
+.social-links a{
+    color: white;
+    text-decoration:none;
+    margin:0 10px;
+}
+header .name{
+    text-align: center;
+}
+.photop{
+    border-style: solid;
+    border-color: black;
+    font-size: large;
+}
+.name li{
+    margin: 0 1rem;
+    position: relative;
+}
+.parentclass{
+    position: relative;
+    display: inline-block;
+}
+.childclass{
+    position: absolute;
+    display: none;
+    list-style-type: none;
+    background-color: black;
+}
+.parentclass:hover .childclass{
+    display: block;
+}
+.parentclass a{
+    text-decoration: none;
+    color: white;
+}
+.parentclass a:hover{
+    color: brown;
+
+}
+.social-links a:hover{
+    color: brown;
+    
+}
+.tappin{
+    font-size: larger;
+    font-style: italic;
+    background-color: lightblue;
+    
+}
+.photo{
+    background-color: lightblue;
+}
+h3,h2,caption{
+    text-decoration: underline;
+}
+
+
+@media screen and (max-width=768px){
+    header{
+        flex-direction: column;
+        text-align: center;
+    }
+    .photo{
+        margin-bottom: 1rem;
+    }
+    .contact{
+        flex-direction: column;
+    }
+    
+} 
+    
+
+
